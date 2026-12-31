@@ -7,7 +7,7 @@ Tell us your phone model and what happened. A screenshot helps.
 ## Common questions
 
 **How do two people play?**
-On the first screen, pick "2 Players". Put the phone on the table between you. Each player taps their own half of the screen.
+On the first screen, pick "2 Players". Put the phone or tablet on the table between you. Each player taps their own half of the screen.
 
 **How do I leave a round?**
 Tap the pause button. Then tap "Quit to menu".
@@ -22,4 +22,4 @@ No. It works with no connection.
 On your device only. If you remove the game, the scores are removed too.
 
 **Can I play online against someone far away?**
-No. Tap Mix is made for one phone on one table.
+No. Tap Mix is made for one device on one table.

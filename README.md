@@ -4,7 +4,9 @@
 
 Tap Mix is a pack of 17 quick tap games by 3SV. You can play alone, or two people can play on one phone at the same time.
 
-- [Privacy Policy](PRIVACY.md)
-- [Support](SUPPORT.md)
+Website: https://tapmix.3sv.vn/
+
+- [Privacy Policy](https://tapmix.3sv.vn/privacy)
+- [Support](https://tapmix.3sv.vn/support)
 
 Contact: contact@3sv.vn
